@@ -1,0 +1,1 @@
+const fs=require('fs');fs.mkdirSync('dist',{recursive:true});for(const p of ['index.html','style.css','app.js','ambient.js','intro.js','coffee-love.json','vendor','art.svg'])fs.cpSync(p,'dist/'+p,{recursive:true});fs.writeFileSync('dist/_redirects','/* /index.html 200\n');console.log('Build ready');
